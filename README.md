@@ -1,11 +1,16 @@
 # Boğaz Taksi — GPT-6.3 Astra karşılaştırması
 
-Aynı oyun isteğinin Medium ve High düşünme seviyeleriyle üretilen ilk sürümleri. Sonraki Sarı Bela geliştirmeleri bu kayda dahil değildir.
+Aynı oyun isteğinin Medium ve High düşünme seviyeleriyle üretilen ilk sürümleri. `sari-bela/` klasörü, High sürümünün ikinci mesajdan sonraki hâlidir.
+
+**Tarayıcıda oyna:** https://mcaninci.github.io/gpt-6-3-taxi-comparison/
 
 | Sürüm | Klasör | Geliştirme portu |
 | --- | --- | --- |
 | Medium | `medium/` | 5186 |
 | High | `high/` | 5187 |
+| Sarı Bela (son hâli) | `sari-bela/` | 5187 |
+
+`docs/` klasörü yayındaki sayfadır. High ve Sarı Bela aynı portu kullanır, aynı anda çalıştırma.
 
 Her sürümün klasöründe `npm ci` ve ardından `npm run dev` çalıştırılır.
 Üretim derlemesi için ilgili klasörde `npm run build` kullanılır.
